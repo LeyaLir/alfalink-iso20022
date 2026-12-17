@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.06">
+	<CstmrCdtTrfInitn>
+		<GrpHdr>
+			<MsgId>7700000016_pain_MSG_20200401_00004</MsgId>
+			<CreDtTm>2020-04-01T10:10:10+04:00</CreDtTm>
+			<NbOfTxs>1</NbOfTxs>
+			<InitgPty>
+				<Nm>Общество с ограниченной ответственностью "Ромашка"</Nm>
+				<Id>
+					<OrgId>
+						<Othr>
+							<Id>7700000009</Id>
+							<SchmeNm>
+								<Cd>TXID</Cd>
+							</SchmeNm>
+						</Othr>
+					</OrgId>
+				</Id>
+			</InitgPty>
+		</GrpHdr>
+		<PmtInf>
+			<PmtInfId>7700000009_pain_PKG_20191007_00015</PmtInfId>
+			<PmtMtd>TRF</PmtMtd>
+			<PmtTpInf>
+				<InstrPrty>NORM</InstrPrty>
+				<SvcLvl>
+					<Cd>NURG</Cd>
+				</SvcLvl>
+			</PmtTpInf>
+			<ReqdExctnDt>2020-04-01</ReqdExctnDt>
+			<Dbtr>
+				<!-- (Реквизит 8) Наименование плательщика: первые 140 символов-->
+				<Nm>Общество с ограниченной ответственностью "Ромашка"</Nm>
+				<PstlAdr>
+					<Ctry>RU</Ctry>
+					<!-- (Реквизит 8) Адрес плательщика: первые 70 символов-->
+					<AdrLine>//ул. Примерная, д. 1, г. Москва, Россия 101000//</AdrLine>
+				</PstlAdr>
+				<Id>
+					<OrgId>
+						<Othr>
+							<!-- (Реквизит 60) ИНН плательщика -->
+							<Id>7700000009</Id>
+							<SchmeNm>
+								<Cd>TXID</Cd>
+							</SchmeNm>
+						</Othr>
+					</OrgId>
+				</Id>
+			</Dbtr>
+			<DbtrAcct>
+				<Id>
+					<Othr>
+						<!-- (Реквизит 9) Счет плательщика -->
+						<Id>40702810800000000001</Id>
+						<SchmeNm>
+							<Cd>BBAN</Cd>
+						</SchmeNm>
+					</Othr>
+				</Id>
+				<Ccy>RUB</Ccy>
+			</DbtrAcct>
+			<DbtrAgt>
+				<FinInstnId>
+					<ClrSysMmbId>
+						<ClrSysId>
+							<Cd>RUCBC</Cd>
+						</ClrSysId>
+						<!-- (Реквизит 11) БИК банка плательщика -->
+						<MmbId>044525593</MmbId>
+					</ClrSysMmbId>
+					<!-- (Реквизит 10) Наименование банка плательщика -->
+					<Nm>АО "АЛЬФА-БАНК" Г МОСКВА</Nm>
+					<PstlAdr>
+						<Ctry>RU</Ctry>
+					</PstlAdr>
+				</FinInstnId>
+			</DbtrAgt>
+			<DbtrAgtAcct>
+				<Id>
+					<Othr>
+						<!-- (Реквизит 12) Корсчет банка плательщика -->
+						<Id>30101810200000000593</Id>
+					</Othr>
+				</Id>
+			</DbtrAgtAcct>
+			<!--Обычный платеж физ лицу внутренний 1-->
+			<CdtTrfTxInf>
+				<PmtId>
+					<InstrId>7700000016_pain_PMT_20200401_0005</InstrId>
+					<!--(Реквизит 3) Номер документа -->
+					<EndToEndId>20</EndToEndId>
+				</PmtId>
+				<PmtTpInf>
+					<SvcLvl>
+						<!-- Вид платежа: NURG - обычные; URGP - срочные -->
+						<Cd>NURG</Cd>
+					</SvcLvl>
+				</PmtTpInf>
+				<Amt>
+					<!-- сумма платежа -->
+					<InstdAmt Ccy="RUB">50.00</InstdAmt>
+				</Amt>
+				<ChrgBr>DEBT</ChrgBr>
+				<CdtrAgt>
+					<FinInstnId>
+						<ClrSysMmbId>
+							<ClrSysId>
+								<Cd>RUCBC</Cd>
+							</ClrSysId>
+							<!-- (Реквизит 14) БИК банка получателя -->
+							<MmbId>044525593</MmbId>
+						</ClrSysMmbId>
+						<!-- (Реквизит 13) Наименование банка получателя -->
+						<Nm>АО "АЛЬФА-БАНК" Г МОСКВА</Nm>
+						<PstlAdr>
+							<Ctry>RU</Ctry>
+						</PstlAdr>
+					</FinInstnId>
+				</CdtrAgt>
+				<CdtrAgtAcct>
+					<Id>
+						<Othr>
+							<!-- (Реквизит 15) Корсчет банка получателя -->
+							<Id>30101810200000000593</Id>
+						</Othr>
+					</Id>
+				</CdtrAgtAcct>
+				<Cdtr>
+					<!-- (Реквизит 16) Наименование получателя (мах 210 символов) -->
+					<Nm>ИВАНОВ ИВАН ИВАНОВИЧ</Nm>
+					<PstlAdr>
+						<Ctry>RU</Ctry>
+					</PstlAdr>
+					<Id>
+						<OrgId>
+							<Othr>
+								<!-- (Реквизит 61) ИНН получателя -->
+								<Id>770000000082</Id>
+								<SchmeNm>
+									<Cd>TXID</Cd>
+								</SchmeNm>
+							</Othr>
+						</OrgId>
+					</Id>
+				</Cdtr>
+				<CdtrAcct>
+					<Id>
+						<Othr>
+							<!-- (Реквизит 17) Счет получателя -->
+							<Id>40817810600000000002</Id>
+							<SchmeNm>
+								<Cd>BBAN</Cd>
+							</SchmeNm>
+						</Othr>
+					</Id>
+				</CdtrAcct>
+				<Purp>
+					<!-- (Очередность 21) Очередность платежа -->
+					<Prtry>5</Prtry>
+				</Purp>
+				<RmtInf>
+					<!-- назначение платежа (мах 210 символов)-->
+					<Ustrd>Оплата по договору №1 от 01.01.2020, НДС не облагается</Ustrd>
+					<Strd>
+						<RfrdDocInf>
+							<Tp>
+								<CdOrPrtry>
+									<Prtry>POD</Prtry>
+								</CdOrPrtry>
+							</Tp>
+							<!--4) Дата документа -->
+							<RltdDt>2020-04-01</RltdDt>
+						</RfrdDocInf>
+						<CdtrRefInf>
+							<!-- 22) Код платежа (УИН)-->
+							<Ref>0</Ref>
+						</CdtrRefInf>
+					</Strd>
+				</RmtInf>
+			</CdtTrfTxInf>
+			<!--обычный платеж юр лицу внутренний 2-->
+			<CdtTrfTxInf>
+				<PmtId>
+					<InstrId>7700000016_pain_PMT_20200401_0006</InstrId>
+					<!--(Реквизит 3) Номер документа -->
+					<EndToEndId>21</EndToEndId>
+				</PmtId>
+				<PmtTpInf>
+					<SvcLvl>
+						<!-- Вид платежа: NURG - обычные; URGP - срочные -->
+						<Cd>NURG</Cd>
+					</SvcLvl>
+				</PmtTpInf>
+				<Amt>
+					<InstdAmt Ccy="RUB">150.00</InstdAmt>
+				</Amt>
+				<ChrgBr>DEBT</ChrgBr>
+				<CdtrAgt>
+					<FinInstnId>
+						<ClrSysMmbId>
+							<ClrSysId>
+								<Cd>RUCBC</Cd>
+							</ClrSysId>
+							<!-- (Реквизит 14) БИК банка получателя -->
+							<MmbId>044525593</MmbId>
+						</ClrSysMmbId>
+						<!-- (Реквизит 13) Наименование банка получателя -->
+						<Nm>АО "АЛЬФА-БАНК" Г МОСКВА</Nm>
+						<PstlAdr>
+							<Ctry>RU</Ctry>
+						</PstlAdr>
+					</FinInstnId>
+				</CdtrAgt>
+				<CdtrAgtAcct>
+					<Id>
+						<Othr>
+							<!-- (Реквизит 15) Корсчет банка получателя -->
+							<Id>30101810200000000593</Id>
+						</Othr>
+					</Id>
+				</CdtrAgtAcct>
+				<Cdtr>
+					<!-- (Реквизит 16) Наименование получателя -->
+					<Nm>АО "Василёк"</Nm>
+					<PstlAdr>
+						<Ctry>RU</Ctry>
+					</PstlAdr>
+					<Id>
+						<OrgId>
+							<Othr>
+								<!-- (Реквизит 61) ИНН получателя -->
+								<Id>7700000023</Id>
+								<SchmeNm>
+									<Cd>TXID</Cd>
+								</SchmeNm>
+							</Othr>
+						</OrgId>
+					</Id>
+				</Cdtr>
+				<CdtrAcct>
+					<Id>
+						<Othr>
+							<!-- (Реквизит 17) Счет получателя -->
+							<Id>40702810700000000004</Id>
+							<SchmeNm>
+								<Cd>BBAN</Cd>
+							</SchmeNm>
+						</Othr>
+					</Id>
+				</CdtrAcct>
+				<Purp>
+					<!-- (Очередность 21) Очередность платежа -->
+					<Prtry>5</Prtry>
+				</Purp>
+				<RmtInf>
+					<Ustrd>Тестирование</Ustrd>
+					<Strd>
+						<RfrdDocInf>
+							<Tp>
+								<CdOrPrtry>
+									<Prtry>POD</Prtry>
+								</CdOrPrtry>
+							</Tp>
+							<!--4) Дата документа -->
+							<RltdDt>2020-04-01</RltdDt>
+						</RfrdDocInf>
+						<CdtrRefInf>
+							<!-- 22) Код платежа (УИН)-->
+							<Ref>0</Ref>
+						</CdtrRefInf>
+					</Strd>
+				</RmtInf>
+			</CdtTrfTxInf>
+		</PmtInf>
+		<SplmtryData>
+			<Envlp>
+				<SgntrSt>
+				</SgntrSt>
+			</Envlp>
+		</SplmtryData>
+	</CstmrCdtTrfInitn>
+</Document>
